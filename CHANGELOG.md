@@ -1,5 +1,20 @@
 ## Changelog
 
+### 1.7.0
+- History upgrade ! Now saved locally _**with content**_. Every work you open is available offline. The first app-open may take a while as offline data is reorganized.
+- Works get downloaded as soon as you add them to To Read ; no need to open them anymore
+- Kudos history
+- Import/export works with their chapters
+- Fix page nav
+- Website status displayed as per otwstatus.org
+- Updates can now see restricted works
+- Filters on Saved Searches
+- Fix the text wrapping around islands
+- Some TTS fixes
+
+Sorry this took this long to come out, I just kept adding stuff and reworked the offline features in light of the earlier apocalypse. This also includes a surprise for January :)
+Don't hesitate to send an email if something looks broken, there's a lot of technical changes.
+
 ### 1.6.20
 - Cloud backups for Premium users
 - Allow use of a Magic link to log in
