@@ -4,7 +4,7 @@ Archive Reader is an unofficial app to browse the archiveofourown.org website mo
 It is not affiliated in any way with Archive of Our Own.
 
 ## Latest version
-You can find the latest version for Android [here](https://github.com/TheCarpetMerchant/archive_reader/releases/tag/v1.6.20).
+You can find the latest version for Android [here](https://github.com/TheCarpetMerchant/archive_reader/releases/tag/v1.7.0).
 
 ## Android : How to install ?
 Please make a backup of the app's data from the Settings before installing an update.
