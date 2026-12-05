@@ -1,5 +1,8 @@
 ## Changelog
 
+### 1.7.1
+Fix an issue where huge works could not download chapter-by-chapter
+
 
 ### 1.7.0
 - History upgrade ! Now saved locally _**with content**_. Every work you open is available offline. The first app-open may take a while as offline data is reorganized.
