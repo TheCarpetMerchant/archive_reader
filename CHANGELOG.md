@@ -1,7 +1,13 @@
 ## Changelog
 
+### 1.7.2
+- Comments history (from the history page, same as kudos history)
+- Fix To Read works metadata not updating on its own
+- Fix a whole bunch of small things
+
+
 ### 1.7.1
-Fix an issue where huge works could not download chapter-by-chapter
+- Fix an issue where huge works could not download chapter-by-chapter
 
 
 ### 1.7.0
