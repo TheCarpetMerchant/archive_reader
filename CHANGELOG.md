@@ -1,5 +1,14 @@
 ## Changelog
 
+### 1.7.3
+- Sort To Read by last read
+- Margins can be set much bigger
+- Show your current chapter in bold in the side menu
+- Link to download more TTS voices
+- Bunch of fixes (Bookmarks, offline for new chapters, needing to hit search twice...)
+- Removed the last dependency on Google services.
+
+
 ### 1.7.2
 - Comments history (from the history page, same as kudos history)
 - Fix To Read works metadata not updating on its own
